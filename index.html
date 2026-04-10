@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/all.css" />
+    <title>Frontend Mentor | Order summary card</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="mt-[100px] mx-5 md:mx-auto">
+      <div
+        class="text-start max-w-84 md:max-w-96 rounded-3xl overflow-hidden shadow-xl mx-auto"
+      >
+        <picture>
+          <source srcset="./images/illustration-hero.svg" />
+          <img
+            class="w-full object-cover"
+            src="./images/illustration-hero.svg"
+            alt="illustration-hero"
+          />
+        </picture>
+        <div class="text-center bg-white p-8">
+          <h1 class="text-2xl/8 md:text-3xl/8 mb-5 font-black neutral-950">
+            Order Summary
+          </h1>
+          <p class="text-gray-500 mb-5">
+            You can now listen to millions of songs, audiobooks, and podcasts on
+            any device anywhere you like!
+          </p>
+          <div
+            class="bg-gray-100 rounded-2xl py-4 px-1 my-3 flex justify-around items-center"
+          >
+            <img src="./images/icon-music.svg" alt="icon-music" />
+            <p class="font-extrabold flex flex-col neutral-950">
+              Annual Plan<span class="text-gray-400 font-semibold"
+                >$59.99/year</span
+              >
+            </p>
+            <button
+              type="button"
+              class="font-bold underline cursor-pointer hover:no-underline change-btn"
+            >
+              Change
+            </button>
+          </div>
+          <div class="font-extrabold">
+            <button
+              type="button"
+              class="w-full py-3 payment-btn cursor-pointer"
+            >
+              Proceed to Payment</button
+            ><button type="button" class="w-full cancel-btn cursor-pointer">
+              Cancel Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
